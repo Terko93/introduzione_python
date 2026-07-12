@@ -9,8 +9,8 @@ citta = input("Da dove vieni? ")
 print ("Ciao " + nome + "!")
 print ("Hai ", eta , " e vieni da " + citta+".")
 
-# logica condizionale if/else
-if  eta <= 18:
+# logica condizionale if/elif/else
+if  eta <18:
     print("Sei minorenne")
 elif eta <65:
     print("Sei maggiorenne")
